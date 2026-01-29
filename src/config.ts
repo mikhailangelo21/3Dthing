@@ -48,7 +48,7 @@ export const PRODUCTS: Product[] = [
     name: "Toothpaste Squeezer",
     price: "฿50",
     specs: ["PLA", "Simple daily-use tool", "Color: ask us"],
-    imageSrc: "/images/product1.jpg",
+    imageSrc: "images/product1.jpg",
     status: "available"
   },
   {
@@ -56,7 +56,7 @@ export const PRODUCTS: Product[] = [
     name: "Fruit Washer Bowl",
     price: "฿190",
     specs: ["PLA", "Kitchen accessory", "Color: ask us"],
-    imageSrc: "/images/product2.jpg",
+    imageSrc: "images/product2.jpg",
     status: "available"
   },
   {
@@ -64,7 +64,7 @@ export const PRODUCTS: Product[] = [
     name: "Coming Soon",
     price: "—",
     specs: ["More PLA products soon"],
-    imageSrc: "/images/product3.jpg",
+    imageSrc: "images/product3.jpg",
     status: "comingSoon"
   }
 ];
